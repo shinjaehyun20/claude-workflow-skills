@@ -5,7 +5,7 @@
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-skills-6B5CE7)](https://code.claude.com/docs/en/skills)
 [![Skills](https://img.shields.io/badge/skills-3-00A86B)](#제공-스킬)
 [![Validate](https://github.com/shinjaehyun20/claude-workflow-skills/workflows/Validate%20marketplace/badge.svg)](https://github.com/shinjaehyun20/claude-workflow-skills/actions/workflows/validate.yml)
-[![Python Support](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](#)
+[![Python Support](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](#)
 [![Platform Support](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
