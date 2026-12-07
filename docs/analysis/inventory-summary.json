@@ -1,0 +1,18 @@
+{
+  "schema_version": "2.0.0",
+  "direct_top_level_skill_count": 301,
+  "release_batch_count": 1,
+  "release_batch": [
+    "weekly-report-evidence"
+  ],
+  "published_skill_count": 3,
+  "published_skills": [
+    "keepworking-loop",
+    "session-to-skill",
+    "weekly-report-evidence"
+  ],
+  "selected_source_skills": {
+    "weekly-report-evidence": "weekly-report"
+  },
+  "missing_selected_source_skills": []
+}

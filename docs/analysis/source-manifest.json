@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.0.0",
+  "files": [
+    {
+      "skill": "keepworking-loop",
+      "source_skill": "keepworking",
+      "relative_path": "README.md",
+      "source_sha256": null,
+      "distribution_sha256": "bab43641154be5c04a0082cb176d62eb0a3b1426bcdfa774b428e3b4a4738274",
+      "transformations": [
+        "maintainer_added"
+      ]
+    },
+    {
+      "skill": "keepworking-loop",
+      "source_skill": "keepworking",
+      "relative_path": "SKILL.md",
+      "source_sha256": "1ff825e91254c05d0951505e5a6f3383448940277de85e01a4fdfb154cd4a579",
+      "distribution_sha256": "7a2f83d7ae6c7d333e0606249f61842a82fb8e278c1d4aaadeb1a57bea76b3de",
+      "transformations": [
+        "maintainer_override"
+      ]
+    },
+    {
+      "skill": "keepworking-loop",
+      "source_skill": "keepworking",
+      "relative_path": "SKILL.md.gemini-version-quarantined-20260703",
+      "source_sha256": "b01cdc08f0a5e2db4882e426414a1fccb7d5e59d919dad6a38107c2ecc4eaace",
+      "distribution_sha256": "b01cdc08f0a5e2db4882e426414a1fccb7d5e59d919dad6a38107c2ecc4eaace",
+      "transformations": []
+    },
+    {
+      "skill": "session-to-skill",
+      "relative_path": "README.md",
+      "source_sha256": null,
+      "distribution_sha256": "6dc65dc245862711af8f9b10f6b3534df9d1e98dd3f0ebf245794152dbfab530",
+      "transformations": [
+        "maintainer_added"
+      ]
+    },
+    {
+      "skill": "session-to-skill",
+      "relative_path": "SKILL.md",
+      "source_sha256": "14076f9da4f924bd88bb7d8f908a783018b2a1cc3208bb4d9f48d47ba7c2065a",
+      "distribution_sha256": "a4bc657039c760fc8e7c5af3595fe97b1e82b5831a499ea2f31fcf490ec50c23",
+      "transformations": [
+        "maintainer_override"
+      ]
+    },
+    {
+      "skill": "weekly-report-evidence",
+      "source_skill": "weekly-report",
+      "relative_path": "README.md",
+      "source_sha256": null,
+      "distribution_sha256": "4e8374d9887bc8efe0c11c01b71706daedee6ee86038badf8e240154685ee50c",
+      "transformations": [
+        "maintainer_added"
+      ]
+    },
+    {
+      "skill": "weekly-report-evidence",
+      "source_skill": "weekly-report",
+      "relative_path": "SKILL.md",
+      "source_sha256": "e139733fd3ee774f3755219d7f618e22ffe87259bd1b66f3f380d738e8dc074f",
+      "distribution_sha256": "1cf510cda17bdb687493a64b038a6f15facc8707afaaaf6fd39dec00f858d896",
+      "transformations": [
+        "maintainer_override"
+      ]
+    }
+  ]
+}
